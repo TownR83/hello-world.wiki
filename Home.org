@@ -1,0 +1,6 @@
+
+`_****Welcome to the hello-world wiki!
+***
+
+> 1. int a =10; /*Initial value for a */
+``int b 5; /*Initial value for b*/
